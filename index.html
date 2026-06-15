@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Profile UI Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="screens-wrapper">
+
+    <!-- ===== SCREEN 1: Profile Page ===== -->
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div class="phone-screen screen-1">
+
+        <!-- Top Nav -->
+        <nav class="top-bar">
+          <div class="top-bar__left">
+            <div class="skeleton skeleton--short"></div>
+          </div>
+          <div class="top-bar__right">
+            <span class="icon-btn">☰</span>
+          </div>
+        </nav>
+
+        <!-- Profile Info -->
+        <section class="profile-header">
+          <div class="profile-avatar-wrap">
+            <div class="avatar avatar--lg avatar--gradient">
+              <div class="avatar__inner"></div>
+            </div>
+            <button class="avatar__add-btn">+</button>
+          </div>
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat__num">284</span>
+              <span class="stat__label">Posts</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">12.4K</span>
+              <span class="stat__label">Followers</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">389</span>
+              <span class="stat__label">Following</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bio -->
+        <div class="profile-bio">
+          <div class="skeleton skeleton--medium"></div>
+          <div class="skeleton skeleton--long"></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="profile-actions">
+          <button class="btn btn--primary">Follow</button>
+          <button class="btn btn--secondary">Message</button>
+          <button class="btn btn--icon">▾</button>
+        </div>
+
+        <!-- Stories Row -->
+        <div class="stories-row">
+          <div class="story-bubble story-bubble--add">
+            <div class="story-bubble__ring story-bubble__ring--add">
+              <div class="story-bubble__inner story-bubble__inner--white">+</div>
+            </div>
+            <span class="story-label">New</span>
+          </div>
+          <div class="story-bubble">
+            <div class="story-bubble__ring story-bubble__ring--pink">
+              <div class="story-bubble__inner story-bubble__inner--pink"></div>
+            </div>
+            <span class="story-label">Travel</span>
+          </div>
+          <div class="story-bubble">
+            <div class="story-bubble__ring story-bubble__ring--purple">
+              <div class="story-bubble__inner story-bubble__inner--purple"></div>
+            </div>
+            <span class="story-label">Food</span>
+          </div>
+          <div class="story-bubble">
+            <div class="story-bubble__ring story-bubble__ring--dark">
+              <div class="story-bubble__inner story-bubble__inner--dark"></div>
+            </div>
+            <span class="story-label">Style</span>
+          </div>
+        </div>
+
+        <!-- View Toggle -->
+        <div class="view-toggle">
+          <button class="view-toggle__btn view-toggle__btn--active">⊞</button>
+          <button class="view-toggle__btn">⊡</button>
+        </div>
+
+        <!-- Grid Posts -->
+        <div class="posts-grid posts-grid--3col">
+          <div class="post-thumb post-thumb--pink-light"></div>
+          <div class="post-thumb post-thumb--pink-mid"></div>
+          <div class="post-thumb post-thumb--purple"></div>
+          <div class="post-thumb post-thumb--gradient1"></div>
+          <div class="post-thumb post-thumb--pink-hot"></div>
+          <div class="post-thumb post-thumb--pink-light"></div>
+        </div>
+
+        <!-- Bottom Nav -->
+        <nav class="bottom-nav">
+          <span class="nav-icon nav-icon--active">⌂</span>
+          <span class="nav-icon">⊕</span>
+          <span class="nav-icon">▣</span>
+          <span class="nav-icon">♡</span>
+          <span class="nav-icon">◯</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ===== SCREEN 2: Feed / Post View ===== -->
+    <div class="phone-frame phone-frame--tall">
+      <div class="phone-notch"></div>
+      <div class="phone-screen screen-2">
+
+        <!-- Top Nav -->
+        <nav class="top-bar">
+          <div class="top-bar__left">
+            <span class="icon-btn">⌂</span>
+          </div>
+          <div class="top-bar__right">
+            <span class="icon-btn">⊡</span>
+            <span class="icon-btn">▽</span>
+          </div>
+        </nav>
+
+        <!-- Stories Strip -->
+        <div class="stories-strip">
+          <div class="story-sm story-sm--ring-pink">
+            <div class="story-sm__inner story-sm__inner--pink"></div>
+          </div>
+          <div class="story-sm story-sm--ring-purple">
+            <div class="story-sm__inner story-sm__inner--purple"></div>
+          </div>
+          <div class="story-sm story-sm--ring-pink">
+            <div class="story-sm__inner story-sm__inner--hot"></div>
+          </div>
+          <div class="story-sm story-sm--ring-purple">
+            <div class="story-sm__inner story-sm__inner--dark"></div>
+          </div>
+          <div class="story-sm story-sm--ring-pink">
+            <div class="story-sm__inner story-sm__inner--pink"></div>
+          </div>
+          <div class="story-sm story-sm--ring-purple">
+            <div class="story-sm__inner story-sm__inner--purple"></div>
+          </div>
+        </div>
+
+        <!-- Feed Post -->
+        <article class="feed-post">
+          <div class="feed-post__header">
+            <div class="feed-post__user">
+              <div class="avatar avatar--sm avatar--pink"></div>
+              <div class="feed-post__meta">
+                <div class="skeleton skeleton--name"></div>
+                <div class="skeleton skeleton--tag"></div>
+              </div>
+            </div>
+            <span class="icon-btn">⋮</span>
+          </div>
+
+          <div class="feed-post__image post-thumb--gradient-feed"></div>
+
+          <div class="feed-post__actions">
+            <div class="feed-post__actions-left">
+              <span class="icon-btn icon-btn--liked">♥</span>
+              <span class="icon-btn">○</span>
+              <span class="icon-btn">▽</span>
+            </div>
+            <span class="icon-btn">⊟</span>
+          </div>
+
+          <div class="feed-post__likes">
+            <div class="skeleton skeleton--likes"></div>
+          </div>
+          <div class="feed-post__caption">
+            <div class="skeleton skeleton--medium"></div>
+            <div class="skeleton skeleton--long"></div>
+          </div>
+
+          <!-- Page dots -->
+          <div class="page-dots">
+            <span class="dot dot--active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Second preview post -->
+        <article class="feed-post feed-post--preview">
+          <div class="feed-post__header">
+            <div class="feed-post__user">
+              <div class="avatar avatar--sm avatar--purple"></div>
+              <div class="feed-post__meta">
+                <div class="skeleton skeleton--name"></div>
+                <div class="skeleton skeleton--tag"></div>
+              </div>
+            </div>
+            <span class="icon-btn">⋮</span>
+          </div>
+        </article>
+
+        <!-- Bottom Nav -->
+        <nav class="bottom-nav">
+          <span class="nav-icon nav-icon--active">⌂</span>
+          <span class="nav-icon">⊕</span>
+          <span class="nav-icon">▣</span>
+          <span class="nav-icon">♡</span>
+          <span class="nav-icon">◯</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ===== SCREEN 3: Explore / Grid View ===== -->
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div class="phone-screen screen-3">
+
+        <!-- Top Nav -->
+        <nav class="top-bar">
+          <div class="top-bar__search">
+            <span class="search-icon">🔍</span>
+            <div class="skeleton skeleton--search"></div>
+          </div>
+          <div class="top-bar__right">
+            <span class="icon-btn">⊙</span>
+          </div>
+        </nav>
+
+        <!-- Filter Row -->
+        <div class="filter-row">
+          <div class="skeleton skeleton--chip"></div>
+          <div class="skeleton skeleton--chip skeleton--chip-lg"></div>
+          <div class="skeleton skeleton--chip"></div>
+        </div>
+
+        <!-- Explore Masonry Grid -->
+        <div class="explore-grid">
+          <!-- Col 1 -->
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--tall explore-cell--peach"></div>
+            <div class="explore-cell explore-cell--short explore-cell--pink-mid"></div>
+            <div class="explore-cell explore-cell--short explore-cell--purple-lt"></div>
+          </div>
+          <!-- Col 2 -->
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--short explore-cell--pink-hot"></div>
+            <div class="explore-cell explore-cell--tall explore-cell--gradient1"></div>
+            <div class="explore-cell explore-cell--short explore-cell--pink-light"></div>
+          </div>
+          <!-- Col 3 -->
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--short explore-cell--purple"></div>
+            <div class="explore-cell explore-cell--short explore-cell--pink-mid"></div>
+            <div class="explore-cell explore-cell--tall explore-cell--gradient2"></div>
+          </div>
+        </div>
+
+        <!-- Second explore row -->
+        <div class="explore-grid explore-grid--2">
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--short explore-cell--pink-light"></div>
+            <div class="explore-cell explore-cell--short explore-cell--purple-lt"></div>
+          </div>
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--tall explore-cell--peach"></div>
+          </div>
+          <div class="explore-col">
+            <div class="explore-cell explore-cell--short explore-cell--pink-hot"></div>
+            <div class="explore-cell explore-cell--short explore-cell--gradient1"></div>
+          </div>
+        </div>
+
+        <!-- Bottom Nav -->
+        <nav class="bottom-nav">
+          <span class="nav-icon">⌂</span>
+          <span class="nav-icon nav-icon--active">⊕</span>
+          <span class="nav-icon">▣</span>
+          <span class="nav-icon">♡</span>
+          <span class="nav-icon">◯</span>
+        </nav>
+      </div>
+    </div>
+
+  </div><!-- end .screens-wrapper -->
+
+</body>
+</html>
